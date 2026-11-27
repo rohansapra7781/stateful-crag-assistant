@@ -23,3 +23,8 @@ arxiv
 
 # Utilities & Environment:
 python-dotenv
+
+# Document Parsing & Vector Search:
+pymupdf4llm
+langchain-pymupdf4llm
+faiss-cpu
