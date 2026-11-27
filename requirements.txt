@@ -1,0 +1,25 @@
+# Frontend & Web Framework:
+streamlit
+fastapi
+uvicorn
+python-multipart
+pydantic
+
+# Agentic Orchestration & Memory:
+langgraph
+langgraph-checkpoint-sqlite
+langchain
+langchain-community
+langchain-core
+langchain-openai
+
+# Document Parsing & Vector Search:
+pymupdf4llm
+faiss-cpu
+
+# Fallback & Web Search Tools:
+duckduckgo-search
+arxiv
+
+# Utilities & Environment:
+python-dotenv
