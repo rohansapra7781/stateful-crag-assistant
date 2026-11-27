@@ -18,7 +18,7 @@ pymupdf4llm
 faiss-cpu
 
 # Fallback & Web Search Tools:
-duckduckgo-search
+ddgs
 arxiv
 
 # Utilities & Environment:
